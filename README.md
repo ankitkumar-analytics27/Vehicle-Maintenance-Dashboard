@@ -12,8 +12,8 @@ It helps analyze and monitor fleet health by combining raw vehicle data with cal
 ---
 
 ## 📂 Project Structure
-VehicleMaintenanceDashboard/
-│
+VehicleMaintenanceDashboard/n
+
 ├── vehicle_service_repair_dataset.xlsx   # Raw dataset
 ├── VehicleMaintenanceDB.sql              # SQL schema + queries
 ├── vehicledata.pbix                      # Power BI dashboard file
