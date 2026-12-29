@@ -58,9 +58,7 @@ VehicleMaintenanceDashboard/
 ---
 
 ## 🚀 Usage
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/ankit-kumar/VehicleMaintenanceDashboard.git
+
 📌 Author
 👤 Ankit Kumar  
 🎓 Aspiring Data Analyst | SQL • Power BI • Python • Tableau
